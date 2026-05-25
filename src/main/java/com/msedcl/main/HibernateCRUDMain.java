@@ -6,6 +6,10 @@ public class HibernateCRUDMain {
 		// TODO Auto-generated method stub
 		System.out.println("Hibernate maven project");
 
+		System.out.println("Hibernate maven project--Delete Branch Changes");
+		
+		
+		
 	}
 
 }
